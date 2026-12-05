@@ -1,0 +1,12 @@
+n=1000 seed=25 alpha=[0.07 0.33 0.86] ['ipm'] 0.66s status=Optimal obj=0.381228 nnz=202887
+n=1000 seed=25 alpha=[0.07 0.33 0.86] ['simplex', 'simplex_strategy=4'] 0.67s status=Optimal obj=0.381228 nnz=202887
+n=1000 seed=25 alpha=[0.07 0.33 0.86] ['simplex', 'simplex_strategy=1'] 120.07s status=Time limit reached obj=0.370837 nnz=202887
+n=1000 seed=25 alpha=[0.07 0.33 0.86] ['simplex'] 120.09s status=Time limit reached obj=0.370837 nnz=202887
+n=1000 seed=40 alpha=[0.05 0.1  0.74] ['ipm'] 0.31s status=Optimal obj=0.662621 nnz=76196
+n=1000 seed=40 alpha=[0.05 0.1  0.74] ['simplex', 'simplex_strategy=4'] 0.25s status=Optimal obj=0.662621 nnz=76196
+n=1000 seed=40 alpha=[0.05 0.1  0.74] ['simplex', 'simplex_strategy=1'] 120.03s status=Time limit reached obj=0.638509 nnz=76196
+n=1000 seed=40 alpha=[0.05 0.1  0.74] ['simplex'] 120.04s status=Time limit reached obj=0.638509 nnz=76196
+n=1000 seed=1 alpha=[0.97 0.7  0.55] ['ipm'] 2.17s status=Optimal obj=1.796472 nnz=423948
+n=1000 seed=1 alpha=[0.97 0.7  0.55] ['simplex', 'simplex_strategy=4'] 2.41s status=Optimal obj=1.796472 nnz=423948
+n=1000 seed=1 alpha=[0.97 0.7  0.55] ['simplex', 'simplex_strategy=1'] 0.64s status=Optimal obj=1.796472 nnz=423948
+n=1000 seed=1 alpha=[0.97 0.7  0.55] ['simplex'] 0.67s status=Optimal obj=1.796472 nnz=423948

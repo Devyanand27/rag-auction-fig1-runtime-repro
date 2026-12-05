@@ -1,0 +1,5 @@
+n=5000 seed=1 alpha=[0.15 0.9  0.91] ['ipm'] 22.72s status=Optimal obj=0.700000 nnz=13053971
+n=5000 seed=1 alpha=[0.15 0.9  0.91] ['simplex', 'simplex_strategy=4'] 21.94s status=Optimal obj=0.700000 nnz=13053971
+n=5000 seed=2 alpha=[0.37 0.58 0.68] ['ipm'] 15.80s status=Optimal obj=0.882981 nnz=866002
+n=5000 seed=2 alpha=[0.37 0.58 0.68] ['simplex', 'simplex_strategy=4'] 10.63s status=Optimal obj=0.882981 nnz=866002
+n=5000 seed=0 alpha=[0.95 0.51 0.65] ['ipm'] 180.17s status=Optimal obj=2.066868 nnz=9296649

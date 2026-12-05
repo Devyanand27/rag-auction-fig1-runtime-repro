@@ -1,0 +1,16 @@
+# Large / third-party inputs (fetch with prepare_data.py)
+data/
+paper.pdf
+paper.txt
+page11.png
+fig1_0.png
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.tmp
+# Never commit credentials
+.env
+*.pem
+*.key

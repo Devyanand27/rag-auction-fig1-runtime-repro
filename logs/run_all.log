@@ -1,0 +1,151 @@
+n=1000 s=0 pre=0.12 lpr=0.21715476401732303 greedy=0.029 naive=1.157852769974852 status=Optimal nnz=1.69e+05
+n=1000 s=1 pre=0.10 lpr=0.6336162700026762 greedy=0.033 naive=1.1602545409987215 status=Optimal nnz=4.24e+05
+n=1000 s=2 pre=0.08 lpr=0.0233829109929502 greedy=0.021 naive=1.0532767929835245 status=Optimal nnz=9.12e+03
+n=1000 s=3 pre=0.09 lpr=0.35973718197783455 greedy=0.028 naive=1.2295520990155637 status=Optimal nnz=2.04e+05
+n=1000 s=4 pre=0.08 lpr=0.024976280983537436 greedy=0.021 naive=1.1578782279975712 status=Optimal nnz=9.26e+03
+n=1000 s=5 pre=0.08 lpr=0.028330798988463357 greedy=0.023 naive=1.1433391690079588 status=Optimal nnz=9.92e+03
+n=1000 s=6 pre=0.12 lpr=0.65328243499971 greedy=0.034 naive=1.1712688819970936 status=Optimal nnz=4.07e+05
+n=1000 s=7 pre=0.11 lpr=0.36882425399380736 greedy=0.029 naive=1.3152510230138432 status=Optimal nnz=2.42e+05
+n=1000 s=8 pre=0.08 lpr=0.031824028003029525 greedy=0.022 naive=1.2343124639883172 status=Optimal nnz=1.05e+04
+n=1000 s=9 pre=0.10 lpr=0.022464339999714866 greedy=0.023 naive=1.1538017299899366 status=Optimal nnz=9e+03
+n=1000 s=10 pre=0.10 lpr=0.5942667149938643 greedy=0.033 naive=1.115318707015831 status=Optimal nnz=4.23e+05
+n=1000 s=11 pre=0.09 lpr=0.03376050898805261 greedy=0.021 naive=1.117454410996288 status=Optimal nnz=1.28e+04
+n=1000 s=12 pre=0.10 lpr=0.38626418699277565 greedy=0.030 naive=1.0704069350031205 status=Optimal nnz=3.12e+05
+n=1000 s=13 pre=0.09 lpr=0.1595252970000729 greedy=0.028 naive=1.0365100460185204 status=Optimal nnz=1.16e+05
+n=1000 s=14 pre=0.11 lpr=0.6662484710104764 greedy=0.032 naive=1.064948415994877 status=Optimal nnz=4.41e+05
+n=1000 s=15 pre=0.09 lpr=0.20076185499783605 greedy=0.028 naive=1.1645460200088564 status=Optimal nnz=1.07e+05
+n=1000 s=16 pre=0.14 lpr=0.529084641020745 greedy=0.031 naive=1.304437174985651 status=Optimal nnz=3.12e+05
+n=1000 s=17 pre=0.11 lpr=0.8622072119906079 greedy=0.031 naive=1.1779917659878265 status=Optimal nnz=3.78e+05
+n=1000 s=18 pre=0.08 lpr=0.1069820940028876 greedy=0.026 naive=1.182917058991734 status=Optimal nnz=5.06e+04
+n=1000 s=19 pre=0.09 lpr=0.4113552850030828 greedy=0.030 naive=1.3544283990049735 status=Optimal nnz=2.95e+05
+n=1000 s=20 pre=0.09 lpr=0.19057048700051382 greedy=0.029 naive=1.1141420179919805 status=Optimal nnz=1.47e+05
+n=1000 s=21 pre=0.08 lpr=0.11147044895915315 greedy=0.027 naive=1.1075352609914262 status=Optimal nnz=5.13e+04
+n=1000 s=22 pre=0.09 lpr=0.28216190499369986 greedy=0.030 naive=1.2267508940130938 status=Optimal nnz=2.05e+05
+n=1000 s=23 pre=0.08 lpr=0.029905176983447745 greedy=0.024 naive=1.1140696450020187 status=Optimal nnz=1.01e+04
+n=1000 s=24 pre=0.14 lpr=0.5513075140188448 greedy=0.032 naive=1.1198329759936314 status=Optimal nnz=3.57e+05
+n=1000 s=25 pre=0.09 lpr=0.607979418040486 greedy=0.029 naive=1.0726275799970608 status=Optimal nnz=2.03e+05
+n=1000 s=26 pre=0.11 lpr=0.5764347079966683 greedy=0.032 naive=1.1236660679860506 status=Optimal nnz=3.98e+05
+n=1000 s=27 pre=0.08 lpr=0.03667657799087465 greedy=0.021 naive=1.2051142390118912 status=Optimal nnz=1.29e+04
+n=1000 s=28 pre=0.10 lpr=0.019891850010026246 greedy=0.022 naive=1.1717746859940235 status=Optimal nnz=9.03e+03
+n=1000 s=29 pre=0.08 lpr=0.023138517019106075 greedy=0.021 naive=1.0953634120232891 status=Optimal nnz=9.04e+03
+n=1000 s=30 pre=0.09 lpr=0.37313794999499805 greedy=0.030 naive=1.2310281750105787 status=Optimal nnz=2.27e+05
+n=1000 s=31 pre=0.08 lpr=0.0688451640016865 greedy=0.025 naive=1.2771369120164309 status=Optimal nnz=3.2e+04
+n=1000 s=32 pre=0.13 lpr=0.8110655570053495 greedy=0.039 naive=1.2905718949914444 status=Optimal nnz=7.14e+05
+n=1000 s=33 pre=0.08 lpr=0.0615782139939256 greedy=0.027 naive=1.2686714329756796 status=Optimal nnz=2.79e+04
+n=1000 s=34 pre=0.09 lpr=0.03376365700387396 greedy=0.025 naive=1.218753077002475 status=Optimal nnz=1.19e+04
+n=1000 s=35 pre=0.08 lpr=0.13577005799743347 greedy=0.027 naive=1.1971869420085568 status=Optimal nnz=6.74e+04
+n=1000 s=36 pre=0.10 lpr=0.447217949986225 greedy=0.031 naive=1.2167603639827576 status=Optimal nnz=3.12e+05
+n=1000 s=37 pre=0.11 lpr=0.4406657400249969 greedy=0.031 naive=1.1161251199955586 status=Optimal nnz=3.17e+05
+n=1000 s=38 pre=0.12 lpr=0.6819621849863324 greedy=0.033 naive=1.115575556003023 status=Optimal nnz=4.3e+05
+n=1000 s=39 pre=0.12 lpr=0.48587839599349536 greedy=0.030 naive=1.0758276259875856 status=Optimal nnz=3.02e+05
+n=1000 s=40 pre=0.09 lpr=0.23962744101299904 greedy=0.026 naive=1.0772685819829348 status=Optimal nnz=7.62e+04
+n=1000 s=41 pre=0.10 lpr=0.21610743898781948 greedy=0.034 naive=1.183640203991672 status=Optimal nnz=1.94e+05
+n=1000 s=42 pre=0.08 lpr=0.023073210002621636 greedy=0.022 naive=1.1427491109934635 status=Optimal nnz=9.15e+03
+n=1000 s=43 pre=0.08 lpr=0.1101683659653645 greedy=0.026 naive=1.0807536920183338 status=Optimal nnz=5.83e+04
+n=1000 s=44 pre=0.08 lpr=0.03643410501535982 greedy=0.025 naive=1.0542387710011099 status=Optimal nnz=3.19e+04
+n=1000 s=45 pre=0.08 lpr=0.03520227599074133 greedy=0.023 naive=1.0438849430065602 status=Optimal nnz=2.05e+04
+n=1000 s=46 pre=0.08 lpr=0.18080250101047568 greedy=0.026 naive=1.1134818319987971 status=Optimal nnz=9.22e+04
+n=1000 s=47 pre=0.09 lpr=0.31028737500309944 greedy=0.030 naive=1.1260169830056839 status=Optimal nnz=1.73e+05
+n=1000 s=48 pre=0.08 lpr=0.06571569197694771 greedy=0.024 naive=1.1235271820041817 status=Optimal nnz=3.57e+04
+n=1000 s=49 pre=0.09 lpr=0.19562093500280753 greedy=0.028 naive=1.1581490100070368 status=Optimal nnz=1.16e+05
+n=5000 s=0 pre=3.29 lpr=125.71122562402161 greedy=0.347 naive=36.665495247987565 status=Optimal nnz=9.3e+06
+n=5000 s=1 pre=3.70 lpr=20.82264148001559 greedy=0.467 naive=36.03234018600779 status=Optimal nnz=1.31e+07
+n=5000 s=2 pre=2.46 lpr=3.5016750499780755 greedy=0.146 naive=36.222229519014945 status=Optimal nnz=8.66e+05
+n=5000 s=3 pre=2.39 lpr=0.4141169450012967 greedy=0.148 naive=35.51621536401217 status=Optimal nnz=1.19e+05
+n=5000 s=4 pre=3.52 lpr=66.65326772400294 greedy=0.416 naive=37.22632071201224 status=Optimal nnz=1.4e+07
+n=5000 s=5 pre=2.37 lpr=0.13678018198697828 greedy=0.109 naive=36.876678586995695 status=Optimal nnz=4.56e+04
+n=5000 s=6 pre=3.00 lpr=11.623587767971912 greedy=0.326 naive=36.33653864500229 status=Optimal nnz=7.53e+06
+n=5000 s=7 pre=2.41 lpr=1.0959987000387628 greedy=0.131 naive=36.24935330200242 status=Optimal nnz=2.6e+05
+n=5000 s=8 pre=2.55 lpr=32.71137602097588 greedy=0.179 naive=38.310054821980884 status=Optimal nnz=2.4e+06
+n=5000 s=9 pre=2.40 lpr=0.13144952300353907 greedy=0.108 naive=38.330201504024444 status=Optimal nnz=4.5e+04
+n=5000 s=10 pre=2.57 lpr=3.1906569749990012 greedy=0.171 naive=39.30699779500719 status=Optimal nnz=2.11e+06
+n=5000 s=11 pre=3.36 lpr=80.26206536000245 greedy=0.372 naive=40.82211418999941 status=Optimal nnz=1.09e+07
+n=5000 s=12 pre=4.25 lpr=391.2687125780212 greedy=0.476 naive=35.779613341990625 status=Optimal nnz=1.77e+07
+n=5000 s=13 pre=2.98 lpr=73.33773161598947 greedy=0.308 naive=36.36392049197457 status=Optimal nnz=8.88e+06
+n=5000 s=14 pre=2.78 lpr=10.94711964900489 greedy=0.233 naive=35.61820954299765 status=Optimal nnz=5e+06
+n=5000 s=15 pre=2.44 lpr=1.9564279869955499 greedy=0.161 naive=36.43005640100455 status=Optimal nnz=1.53e+06
+n=5000 s=16 pre=2.49 lpr=5.089034695003647 greedy=0.180 naive=35.6282120970136 status=Optimal nnz=2.56e+06
+n=5000 s=17 pre=2.46 lpr=10.8359597499948 greedy=0.189 naive=35.62153250200208 status=Optimal nnz=2.82e+06
+n=5000 s=18 pre=2.32 lpr=0.6304320640047081 greedy=0.134 naive=36.13524350197986 status=Optimal nnz=1.13e+05
+n=5000 s=19 pre=2.28 lpr=1.044570523983566 greedy=0.132 naive=36.1931548389839 status=Optimal nnz=3.72e+05
+n=5000 s=20 pre=2.32 lpr=1.8361401520087384 greedy=0.140 naive=36.59072532999562 status=Optimal nnz=5.03e+05
+n=5000 s=21 pre=2.28 lpr=0.17022468298091553 greedy=0.103 naive=35.99527532301727 status=Optimal nnz=5.63e+04
+n=5000 s=22 pre=2.35 lpr=5.20446978698601 greedy=0.133 naive=35.940398122998886 status=Optimal nnz=4.26e+05
+n=5000 s=23 pre=3.66 lpr=384.89517668797635 greedy=0.511 naive=35.63730091101024 status=Optimal nnz=1.8e+07
+n=5000 s=24 pre=3.27 lpr=58.881887182971695 greedy=0.347 naive=35.837011719995644 status=Optimal nnz=1.17e+07
+n=5000 s=25 pre=2.42 lpr=16.66783856099937 greedy=0.173 naive=35.3050850550062 status=Optimal nnz=2.25e+06
+n=5000 s=26 pre=2.25 lpr=1.9989385059743654 greedy=0.130 naive=34.98284259199863 status=Optimal nnz=3.53e+05
+n=5000 s=27 pre=2.29 lpr=9.641385357972467 greedy=0.139 naive=35.937749492994044 status=Optimal nnz=1.28e+06
+n=5000 s=28 pre=2.81 lpr=37.11089469102444 greedy=0.293 naive=36.210766948002856 status=Optimal nnz=7.27e+06
+n=5000 s=29 pre=2.51 lpr=10.586086265015183 greedy=0.184 naive=36.291623013006756 status=Optimal nnz=3.05e+06
+n=5000 s=30 pre=2.59 lpr=12.85341233300278 greedy=0.243 naive=36.601544200995704 status=Optimal nnz=5.51e+06
+n=5000 s=31 pre=3.24 lpr=19.960159062989987 greedy=0.416 naive=35.529071175988065 status=Optimal nnz=1.04e+07
+n=5000 s=32 pre=2.30 lpr=0.6054759340186138 greedy=0.133 naive=36.25206328599597 status=Optimal nnz=4.98e+05
+n=5000 s=33 pre=2.33 lpr=0.6725326080049854 greedy=0.133 naive=36.43057581598987 status=Optimal nnz=4.07e+05
+n=5000 s=34 pre=2.43 lpr=11.543258887977572 greedy=0.160 naive=36.61956244899193 status=Optimal nnz=1.64e+06
+n=5000 s=35 pre=2.48 lpr=15.71500908798771 greedy=0.215 naive=36.49893441499444 status=Optimal nnz=3.9e+06
+n=5000 s=36 pre=2.19 lpr=0.771546870993916 greedy=0.127 naive=35.82664393002051 status=Optimal nnz=2.68e+05
+n=5000 s=37 pre=2.19 lpr=0.15944888201192953 greedy=0.102 naive=35.50576739900862 status=Optimal nnz=4.87e+04
+n=5000 s=38 pre=2.20 lpr=1.133993384981295 greedy=0.132 naive=35.049446859018644 status=Optimal nnz=3.97e+05
+n=5000 s=39 pre=2.71 lpr=29.722432539012516 greedy=0.241 naive=35.583315307012526 status=Optimal nnz=6.31e+06
+n=5000 s=40 pre=2.25 lpr=0.1727178820001427 greedy=0.105 naive=36.30870483198669 status=Optimal nnz=5.03e+04
+n=5000 s=41 pre=3.04 lpr=42.08876004698686 greedy=0.342 naive=35.11004681099439 status=Optimal nnz=1.07e+07
+n=5000 s=42 pre=3.19 lpr=99.44157664504019 greedy=0.405 naive=35.521386553009506 status=Optimal nnz=1.28e+07
+n=5000 s=43 pre=2.99 lpr=20.639999990002252 greedy=0.364 naive=35.86567671599914 status=Optimal nnz=1.11e+07
+n=5000 s=44 pre=2.59 lpr=7.51359490599134 greedy=0.247 naive=35.33249447902199 status=Optimal nnz=5.15e+06
+n=5000 s=45 pre=2.17 lpr=0.15474677298334427 greedy=0.116 naive=34.51043642900186 status=Optimal nnz=4.8e+04
+n=5000 s=46 pre=2.10 lpr=0.3291653089981992 greedy=0.125 naive=34.54146784899058 status=Optimal nnz=1.86e+05
+n=5000 s=47 pre=2.65 lpr=72.53761942998972 greedy=0.271 naive=34.90025816200068 status=Optimal nnz=7.16e+06
+n=5000 s=48 pre=2.12 lpr=0.5420812899828888 greedy=0.127 naive=35.12462795598549 status=Optimal nnz=1.71e+05
+n=5000 s=49 pre=2.13 lpr=0.17132491600932553 greedy=0.102 naive=35.136889259010786 status=Optimal nnz=5.16e+04
+n=20000 s=0 SKIPPED neighbour nnz > 4e+07 after 9216/20000 rows naive=None
+n=20000 s=1 SKIPPED neighbour nnz > 4e+07 after 14336/20000 rows naive=None
+n=20000 s=2 SKIPPED neighbour nnz > 4e+07 after 11264/20000 rows naive=None
+n=20000 s=3 SKIPPED neighbour nnz > 4e+07 after 6144/20000 rows naive=None
+n=20000 s=4 SKIPPED neighbour nnz > 4e+07 after 18432/20000 rows naive=None
+n=20000 s=5 pre=34.21 lpr=684.1745624339965 greedy=1.053 naive=None status=Optimal nnz=2.14e+07
+n=20000 s=6 SKIPPED neighbour nnz > 4e+07 after 7168/20000 rows naive=None
+n=20000 s=7 SKIPPED neighbour nnz > 4e+07 after 18432/20000 rows naive=None
+n=20000 s=8 pre=32.65 lpr=0.47805877498467453 greedy=0.438 naive=None status=Optimal nnz=1.8e+05
+n=20000 s=9 pre=32.91 lpr=1.11286697696778 greedy=0.438 naive=None status=Optimal nnz=2.21e+05
+n=20000 s=10 SKIPPED neighbour nnz > 4e+07 after 17408/20000 rows naive=None
+n=20000 s=11 pre=32.96 lpr=10.28422843903536 greedy=0.512 naive=None status=Optimal nnz=1.19e+06
+n=20000 s=12 SKIPPED neighbour nnz > 4e+07 after 15360/20000 rows naive=None
+n=20000 s=13 SKIPPED neighbour nnz > 4e+07 after 6144/20000 rows naive=None
+n=20000 s=14 pre=33.44 lpr=380.0307971590373 greedy=0.881 naive=None status=Optimal nnz=1.48e+07
+n=20000 s=15 SKIPPED neighbour nnz > 4e+07 after 6144/20000 rows naive=None
+n=20000 s=16 SKIPPED neighbour nnz > 4e+07 after 8192/20000 rows naive=None
+n=20000 s=17 SKIPPED neighbour nnz > 4e+07 after 17408/20000 rows naive=None
+n=20000 s=18 pre=31.93 lpr=0.9424651999725029 greedy=0.476 naive=None status=Optimal nnz=3.88e+05
+n=20000 s=19 pre=32.35 lpr=40.73926292700344 greedy=0.570 naive=None status=Optimal nnz=3.49e+06
+n=20000 s=20 pre=35.84 lpr=None greedy=1.287 naive=None status=skipped_memory_cap nnz=3e+07
+n=20000 s=21 pre=31.81 lpr=0.5089519870234653 greedy=0.419 naive=None status=Optimal nnz=1.8e+05
+n=20000 s=22 pre=32.48 lpr=144.69404543499695 greedy=0.627 naive=None status=Optimal nnz=6.46e+06
+n=20000 s=23 SKIPPED neighbour nnz > 4e+07 after 8192/20000 rows naive=None
+n=20000 s=24 pre=32.30 lpr=6.301905714994064 greedy=0.501 naive=None status=Optimal nnz=1.31e+06
+n=20000 s=25 SKIPPED neighbour nnz > 4e+07 after 5120/20000 rows naive=None
+n=20000 s=26 SKIPPED neighbour nnz > 4e+07 after 7168/20000 rows naive=None
+n=20000 s=27 pre=32.58 lpr=14.091655639000237 greedy=0.513 naive=None status=Optimal nnz=1.52e+06
+n=20000 s=28 pre=32.49 lpr=13.551228080992587 greedy=0.544 naive=None status=Optimal nnz=1.46e+06
+n=20000 s=29 pre=34.17 lpr=0.8192357750085648 greedy=0.488 naive=None status=Optimal nnz=4.12e+05
+n=20000 s=30 SKIPPED neighbour nnz > 4e+07 after 18432/20000 rows naive=None
+n=20000 s=31 pre=32.36 lpr=0.5244283970096149 greedy=0.418 naive=None status=Optimal nnz=1.81e+05
+n=20000 s=32 pre=33.61 lpr=468.3743138689897 greedy=0.860 naive=None status=Optimal nnz=1.52e+07
+n=20000 s=33 pre=33.71 lpr=377.84564593300456 greedy=0.798 naive=None status=Optimal nnz=1.29e+07
+n=20000 s=34 pre=33.67 lpr=252.41088905200013 greedy=0.690 naive=None status=Optimal nnz=9.35e+06
+n=20000 s=35 pre=32.81 lpr=0.5257883630110882 greedy=0.397 naive=None status=Optimal nnz=1.8e+05
+n=20000 s=36 SKIPPED neighbour nnz > 4e+07 after 6144/20000 rows naive=None
+n=20000 s=37 SKIPPED neighbour nnz > 4e+07 after 7168/20000 rows naive=None
+n=20000 s=38 SKIPPED neighbour nnz > 4e+07 after 5120/20000 rows naive=None
+n=20000 s=39 SKIPPED neighbour nnz > 4e+07 after 7168/20000 rows naive=None
+n=20000 s=40 SKIPPED neighbour nnz > 4e+07 after 4096/20000 rows naive=None
+n=20000 s=41 pre=31.89 lpr=0.5187963169883005 greedy=0.400 naive=None status=Optimal nnz=1.8e+05
+n=20000 s=42 pre=32.00 lpr=0.47668450299534015 greedy=0.400 naive=None status=Optimal nnz=1.8e+05
+n=20000 s=43 SKIPPED neighbour nnz > 4e+07 after 12288/20000 rows naive=None
+n=20000 s=44 SKIPPED neighbour nnz > 4e+07 after 5120/20000 rows naive=None
+n=20000 s=45 pre=32.13 lpr=2.1072571800032165 greedy=0.485 naive=None status=Optimal nnz=3.24e+05
+n=20000 s=46 pre=33.55 lpr=645.063860424998 greedy=0.968 naive=None status=Optimal nnz=2.01e+07
+n=20000 s=47 pre=33.04 lpr=208.222178652999 greedy=0.720 naive=None status=Optimal nnz=9.4e+06
+n=20000 s=48 SKIPPED neighbour nnz > 4e+07 after 7168/20000 rows naive=None
+n=20000 s=49 pre=32.84 lpr=9.860343679989455 greedy=0.518 naive=None status=Optimal nnz=1.54e+06
+DONE
